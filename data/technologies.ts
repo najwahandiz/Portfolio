@@ -33,6 +33,7 @@ export const logos: Record<string, string> = {
 export const technologyGroups = [
   {
     "title": "Frontend",
+    "purpose": "To build responsive interfaces and interactive dashboards.",
     "names": [
       "HTML5",
       "CSS",
@@ -48,6 +49,7 @@ export const technologyGroups = [
   },
   {
     "title": "Backend & APIs",
+    "purpose": "To connect interfaces, application logic, and databases.",
     "names": [
       "PHP",
       "Laravel",
@@ -57,6 +59,7 @@ export const technologyGroups = [
   },
   {
     "title": "AI & automation",
+    "purpose": "To connect AI recommendations and automated workflows.",
     "names": [
       "Google Gemini",
       "n8n"
@@ -64,6 +67,7 @@ export const technologyGroups = [
   },
   {
     "title": "Analytics & tracking",
+    "purpose": "To measure site activity, search visibility, and performance.",
     "names": [
       "Google Tag Manager",
       "Google Analytics 4",
@@ -73,6 +77,7 @@ export const technologyGroups = [
   },
   {
     "title": "Version control & testing",
+    "purpose": "To track changes and check application behavior.",
     "names": [
       "Git",
       "GitHub",

@@ -15,6 +15,7 @@ export function Hero() {
     <HeroBackground />
     <motion.div className="hero-content shell" style={reduced ? undefined : { y, opacity, scale }}>
       <p className="hero-kicker"><span className="status-dot" /> JUNIOR WEB DEVELOPER <span className="kicker-divider">/</span> CASABLANCA, MOROCCO</p>
+      <p className="hero-name">Najwa Handiz<span aria-hidden="true">.</span></p>
       <h1 id="hero-title"><span className="hero-title-line">I build websites that</span><span className="hero-title-line hero-title-muted">bring your brand to life.</span></h1>
       <p className="hero-description">Thoughtful interfaces. Purposeful experiences.<br />Websites, dashboards, and workflows built to make a difference.</p>
       <div className="hero-actions">

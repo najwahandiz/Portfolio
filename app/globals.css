@@ -273,7 +273,7 @@ nav{font-size:14px}.brand-sub{font-size:10px;letter-spacing:.12em}
 .portrait-note,.portrait-note>span:last-child,.portrait-caption,.portrait-caption>span:last-child,.about .languages{font-size:14px;letter-spacing:.02em}
 .about .languages b{font-size:16px}
 /* Concise project previews: internship tiles and numbered learning rows. */
-@media(min-width:701px){.time-chapter:last-child{min-height:var(--journey-intro-height,650px)}}
+
 .internship-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .work-card.compact-project{min-width:0;padding:27px;display:flex;flex-direction:column;gap:22px;border-radius:18px;transform-style:flat}
 .internship-project{position:relative;overflow:hidden}
@@ -311,3 +311,75 @@ nav{font-size:14px}.brand-sub{font-size:10px;letter-spacing:.12em}
 @media(min-width:701px) and (max-width:1000px){.personal-grid .work-card.learning-project{grid-template-columns:26px 180px minmax(0,1fr)}.learning-project .project-technologies{grid-column:3}}
 @media(max-width:700px){.project-thumbnail img{height:170px}.learning-project .project-thumbnail{grid-column:2;grid-row:1}.learning-project .project-thumbnail img{height:160px}.learning-project .project-summary{grid-column:2;grid-row:2}.learning-project .project-technologies{grid-column:2;grid-row:3}}
 @media(prefers-reduced-motion:reduce){.project-thumbnail img{transition:none;transform:none!important}.section-light svg{transform:none!important;opacity:.7!important}.section-frame .about-scroll-reveal:focus-within{transform:none!important;opacity:1!important}}
+
+/* Clear chapter changes, with light trails that follow native scrolling. */
+html{scroll-behavior:smooth}
+.brand{font-size:21px;font-weight:600;letter-spacing:-.025em;line-height:1.35}
+.brand img{width:48px;height:48px}.brand-sub{margin-top:5px;font-weight:400;letter-spacing:.12em}
+.hero-name{font-size:clamp(26px,3vw,40px);font-weight:500;letter-spacing:-.035em;line-height:1.2;margin-top:24px;color:#f3eafa}
+.hero-name>span{color:#dda9ce}.hero h1{margin-top:18px}
+.about.section{padding-bottom:48px}
+.section-frame,.section-frame.contact{padding:0 0 90px}
+.section-transition{position:relative;height:160px;margin-bottom:40px;background:radial-gradient(ellipse at 50% 0,#b28bdf12,transparent 72%)}
+.section-light{height:160px;z-index:0;mask-image:linear-gradient(transparent,#000 22%,#000 65%,transparent)}
+.section-light svg{height:140px}
+.section-chapter{position:absolute;bottom:12px;left:0;right:0;display:flex;align-items:center;gap:24px;color:#d2bedf;font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-align:left}
+.section-chapter i{height:1px;flex:1;background:linear-gradient(90deg,#b69bee,#e5adce);transform-origin:left;box-shadow:0 0 12px #b69bee66}
+.section-chapter b{font-size:20px;font-weight:400;margin-left:12px;color:#e5adce}
+.work-label{align-items:center;padding:26px 28px;border:1px solid #c4a0fb42;border-left:3px solid #c7a1ed;border-radius:14px;background:linear-gradient(110deg,#bc8be715,transparent);letter-spacing:0;text-transform:none;gap:20px}
+.work-group-kicker{font-size:11px;font-weight:500;letter-spacing:.12em;line-height:1.6;color:#cda9e9;margin-bottom:8px}
+.work-label h3{font-size:clamp(28px,3vw,38px);font-weight:500;letter-spacing:-.035em;line-height:1.15;color:#f3eafa}
+.work-label h3>span{color:#d3a6e9}
+.work-group-description{font-size:14px;line-height:1.8;color:#c5b8d2;text-align:right}
+.personal-label{margin-top:64px;border-color:#94b5eb42;border-left-color:#a2bdf4;background:linear-gradient(110deg,#809eea16,transparent)}
+.personal-label .work-group-kicker,.personal-label h3>span{color:#b0c7fa}
+.section-frame .about-scroll-reveal:focus-within{opacity:1!important;transform:none!important}
+@media(max-width:700px){
+ .brand{font-size:clamp(15px,4vw,19px);gap:8px}.brand img{width:36px;height:36px}.brand-sub{font-size:8px}
+ .header-inner{gap:8px}nav{gap:10px;font-size:11px}nav .nav-contact{padding:7px 9px}.nav-contact span{margin-left:3px}
+ .hero-name{margin-top:22px;font-size:28px}.hero h1{margin-top:16px}
+ .about.section{padding-bottom:24px}.section-frame,.section-frame.contact{padding:0 0 60px}
+ .section-transition{height:128px;margin-bottom:28px}.section-light{height:125px}.section-light svg{height:105px}
+ .section-chapter{gap:12px;font-size:10px;letter-spacing:.04em;bottom:8px}.section-chapter>span:last-child{max-width:135px;text-align:right}.section-chapter i{min-width:18px}.section-chapter b{font-size:16px;margin-left:4px}
+ .work-label{padding:22px 18px;align-items:flex-start;gap:14px}.work-label h3{font-size:29px}.work-group-kicker{font-size:10px;letter-spacing:.08em}.work-group-description{text-align:left;font-size:13px}.personal-label{margin-top:42px}
+}
+@media(max-width:360px){nav{gap:8px}nav .nav-contact{padding:7px}.nav-contact span{display:none}.brand{font-size:15px;gap:5px}.brand img{width:30px;height:30px}.brand-sub{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.section-chapter i{transform:none!important}.about-scroll-reveal{opacity:1!important;transform:none!important}}
+
+/* Recruiter-facing previews: clear actions, concise proof, readable text. */
+:root{--muted:#c7cad1}
+.hero-actions .hero-work{background:linear-gradient(115deg,#d1bdf9,#efbad7);border-color:#e4c9fb;color:#21132e;box-shadow:0 6px 30px #ba7ee52b}
+.hero-actions .hero-work:hover{background:#ead9ff;border-color:#f0e4ff}
+.hero-actions .hero-contact{background:transparent;border-color:#c5afd580;color:#f3eafa;box-shadow:none}
+.hero-actions .hero-contact:hover{background:#c4a0fb10;border-color:#e4c9fb}
+.button:hover{transform:translateY(-2px) scale(1.025)}
+.project-excerpt,.card-description,.chapter-description,.time-intro-copy,.about-copy>p,.tech-purpose{font-size:16px;color:#c7cad1;line-height:1.75}
+.chapter-result{margin-top:22px;font-size:16px;line-height:1.75;color:#e5dbea;padding:15px 18px;border-left:2px solid #c5a0e8;background:#c4a0fb0a;border-radius:0 8px 8px 0;max-width:48ch}
+.chapter-result>span{display:block;color:#cba8e7;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px}
+.tech-group>div{min-width:0}.tech-purpose{margin-top:12px;max-width:32ch}
+.tech-group{grid-template-columns:minmax(230px,.85fr) minmax(0,1.6fr)}
+.contact-email-button{display:inline-grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 24px;margin-top:34px;padding:24px 30px;border:1px solid #dcc3fa80;border-radius:18px;background:linear-gradient(115deg,#d1bdf9,#efbad7);color:#21132e;text-align:left;max-width:100%;box-shadow:0 8px 40px #ba7ee525;transition:transform .25s,box-shadow .25s}
+.contact-email-label{font-size:11px;font-weight:600;letter-spacing:.12em}
+.contact-email-address{grid-column:1;font-size:clamp(18px,2.5vw,30px);font-weight:500;line-height:1.4;letter-spacing:-.025em;overflow-wrap:anywhere}
+.contact-email-arrow{grid-column:2;grid-row:1/3;font-size:30px}
+.contact-email-button:hover{transform:translateY(-3px);box-shadow:0 12px 50px #ba7ee540}
+@media(max-width:1000px){.tech-group{grid-template-columns:1fr}.tech-purpose{max-width:55ch}}
+@media(max-width:700px){
+ .hero-background canvas{opacity:.6;mask-image:linear-gradient(#000,#0006 25%,#0003 55%,#0008 85%,transparent)}
+ .hero-description,.about-copy>p,.project-excerpt,.chapter-description,.time-intro-copy,.tech-purpose{font-size:16px}
+ .contact-email-button{width:100%;padding:20px 16px;gap:6px 12px}.contact-email-address{font-size:clamp(16px,4.7vw,22px)}.contact-email-arrow{font-size:24px}
+ .chapter-result{padding:14px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.button:hover,.project-action:hover,.contact-email-button:hover{transform:none!important}}
+.contact-socials{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+.contact-social{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:10px 18px;border:1px solid #c5a0e845;border-radius:10px;color:#eadcf7;font-size:16px;transition:background .2s,border-color .2s}
+.contact-social:hover{background:#c5a0e81c;border-color:#d0b9f0}
+@media(max-width:1000px){.tech-group{grid-template-columns:1fr}}
+@media(max-width:360px){.contact-email-address{grid-column:1/-1;font-size:16px;letter-spacing:-.025em}.contact-email-arrow{grid-column:2;grid-row:1}.contact-email-button{padding:18px 12px;gap:10px}}
+
+/* Original compact previews, with a live link beside the technology icons. */
+.project-technologies{align-items:center;justify-content:space-between;gap:12px}
+.project-technologies .stack{min-width:0;flex-wrap:wrap}
+.project-demo-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid #b997e34d;border-radius:8px;color:#e2cff3;font-size:14px;white-space:nowrap;transition:background .2s,border-color .2s}
+.project-demo-link:hover{background:#c5a0e815;border-color:#d0b9f0}
+.learning-project .project-technologies{justify-content:space-between}
