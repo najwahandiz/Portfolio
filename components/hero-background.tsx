@@ -1,10 +1,9 @@
 ﻿'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 
 export function HeroBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -74,7 +73,7 @@ export function HeroBackground() {
     function syncMotion() {
       cancelAnimationFrame(frame);
       draw();
-      if (!paused && !motion.matches && visible && !document.hidden) {
+      if (!motion.matches && visible && !document.hidden) {
         lastTime = performance.now();
         frame = requestAnimationFrame(tick);
       }
@@ -103,12 +102,7 @@ export function HeroBackground() {
       motion.removeEventListener('change', syncMotion);
       document.removeEventListener('visibilitychange', syncMotion);
     };
-  }, [paused]);
+  }, []);
 
-  return <>
-    <div className="hero-background" aria-hidden="true"><canvas ref={canvasRef} /></div>
-    <button className="background-toggle" type="button" aria-pressed={paused} onClick={() => setPaused(!paused)}>
-      <span aria-hidden="true">{paused ? '▷' : 'Ⅱ'}</span> {paused ? 'Resume background motion' : 'Pause background motion'}
-    </button>
-  </>;
+  return <div className="hero-background" aria-hidden="true"><canvas ref={canvasRef} /></div>;
 }

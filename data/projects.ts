@@ -4,12 +4,12 @@ export const projects: Project[] = [
   {
     "slug": "at-workflow",
     "title": "ATworkflow",
-    "category": "Agency operations & marketing analytics",
-    "description": "ATworkflow is a full-stack platform for digital agency operations and client reporting. It brings project management, time tracking, HR, creative workflows, and campaign analytics into one workspace.",
-    "cover": "/assets/at-workflow-black.png",
-    "caption": "AI-generated illustrative employee leave dashboard. Fictional employees, balances, and requests; not a screenshot of the team’s platform.",
+    "category": "CRM and agency operations",
+    "description": "ATworkflow is a team-built CRM and agency operations platform. I contributed to its timesheet and employee leave management features, helping bring working hours, absences, and leave balances into clearer view.",
+    "cover": "/assets/at-workflow-timesheet-cover.png",
+    "caption": "AI-generated illustrative timesheet and leave dashboard with fictional demo data; not a screenshot of the platform.",
     "role": "Junior full-stack developer",
-    "context": "Team project · Employee leave balances",
+    "context": "Team project · Timesheets and leave management",
     "technologies": [
       "Vue 3",
       "Vuetify",
@@ -21,20 +21,32 @@ export const projects: Project[] = [
     ],
     "sections": [
       {
-        "title": "What the platform does",
-        "body": "Agency teams can assign tasks, log time, coordinate creative requests, and manage HR and commercial activities. Campaign dashboards and report exports help teams monitor client performance."
+        "title": "The platform",
+        "body": "ATworkflow brings together agency operations in a shared CRM, including project coordination, time tracking, HR, creative work, and reporting. The platform was built by a team; my work focused on specific timesheet and leave management features within this wider product."
       },
       {
-        "title": "My contribution",
-        "body": "I contributed to the platform as part of the team, focusing mainly on employee leave balances. I worked on calculating available leave and showing balances alongside requests and approvals so HR could track them in one place."
+        "title": "The challenge",
+        "body": "Working hours and absences need to be read together to give teams a useful picture of an employee's time. The goal was to make weekly activity easier to review while giving HR a clearer view of how leave balances are calculated and used."
+      },
+      {
+        "title": "Weekly timesheets",
+        "body": "I worked on the weekly timesheet view, which organizes entries by employee, week, and day. It brings worked hours, leave, and sick days together, with totals and an indication of missing hours. Filters help authorized users review employees and periods, while individual users can view their own timesheets."
+      },
+      {
+        "title": "Leave balances and requests",
+        "body": "I worked on employee leave balances, including the calculation and presentation of initial balances, accrued days, leave taken, and the current balance. The annual view brings monthly details and requests together, with search, filters, and a breakdown that helps explain each balance."
+      },
+      {
+        "title": "Working within an existing product",
+        "body": "I contributed within the team's existing application, using Vue and Vuetify for the interface and connecting it to the platform's API. This work involved turning HR and time-tracking rules into readable views while fitting the surrounding CRM workflows."
       }
     ],
     "links": [],
     "professional": true,
     "coverKind": "illustration",
     "coverLabel": "AI-generated mockup · Demo data",
-    "coverWidth": 1536,
-    "coverHeight": 1024
+    "coverWidth": 1672,
+    "coverHeight": 941
   },
   {
     "slug": "atirao-website",
@@ -83,12 +95,12 @@ export const projects: Project[] = [
   {
     "slug": "at-boost",
     "title": "AT Boost Website",
-    "category": "Website built from scratch",
-    "description": "I designed and built the AT Boost website from scratch, from its visual direction and responsive pages to its Laravel backend and protected forms.",
+    "category": "Business website",
+    "description": "I developed the AT Boost website frontend and backend in coordination with the technical lead, including responsive pages, forms, and tracking.",
     "cover": "/assets/at-boost-website-screenshot.png",
     "caption": "AT Boost website screenshot supplied by Najwa.",
     "role": "Full-stack developer",
-    "context": "Design and development",
+    "context": "Development with technical lead",
     "technologies": [
       "PHP",
       "Laravel",
@@ -101,7 +113,7 @@ export const projects: Project[] = [
     "sections": [
       {
         "title": "From concept to website",
-        "body": "I defined the visual direction, page structure, and user journeys, then built the frontend and backend. The public website introduces the AT Boost group and its relationship with Atirao. Visitors can explore agency expertise, service pages, resources, and routes for project enquiries and recruitment."
+        "body": "I worked on the visual direction, page structure, frontend, and backend in coordination with the technical lead. The public website introduces the AT Boost group and its relationship with Atirao. Visitors can explore agency expertise, service pages, resources, and routes for project enquiries and recruitment."
       },
       {
         "title": "Laravel application structure",
@@ -183,13 +195,14 @@ export const projects: Project[] = [
     "cover": "/assets/stockflow.webp",
     "caption": "StockFlow dashboard screenshot. Portfolio demonstration; displayed figures are demo data.",
     "role": "Developer",
-    "context": "Portfolio project",
+    "context": "Simplon practical project",
     "technologies": [
       "Next.js",
       "Redux Toolkit",
       "Tailwind CSS",
       "JSON Server",
-      "Chart.js"
+      "Chart.js",
+      "Gemini"
     ],
     "sections": [
       {
@@ -216,10 +229,12 @@ export const projects: Project[] = [
     "cover": "/assets/beautymatch.webp",
     "caption": "BeautyMatch storefront screenshot. Portfolio demonstration; displayed figures are demo data.",
     "role": "Developer",
-    "context": "Portfolio project",
+    "context": "Simplon practical project",
     "technologies": [
       "React",
       "Redux Toolkit",
+      "JavaScript",
+      "Tailwind CSS",
       "Gemini",
       "n8n",
       "Vitest"
@@ -254,7 +269,7 @@ export const projects: Project[] = [
     "cover": "/assets/aura-sadaqa.webp",
     "caption": "Illustrative demo with a sample document and chat response",
     "role": "Developer",
-    "context": "Portfolio project",
+    "context": "Simplon practical project",
     "technologies": [
       "Next.js",
       "Gemini",

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView, useReducedMotion, useScroll, useTransform } from 'motion/react';
+import { useLanguage } from './language';
 
 type Chapter={id:string;year:string;label:string;content:React.ReactNode};
 
@@ -22,6 +23,7 @@ function ChapterStep({chapter,index,active,onActive}:{chapter:Chapter;index:numb
 }
 
 export function JourneyExperience({chapters}:{chapters:Chapter[]}){
+  const {t}=useLanguage();
   const ref=useRef<HTMLDivElement>(null);
   const introRef=useRef<HTMLDivElement>(null);
   const [active,setActive]=useState(0);
@@ -40,11 +42,11 @@ export function JourneyExperience({chapters}:{chapters:Chapter[]}){
   },[]);
   return <div className="time-experience" ref={ref}>
     <div className="time-intro" ref={introRef}>
-      <p className="eyebrow">A LITTLE OF MY JOURNEY</p>
-      <h2 id="journey-title">Let’s go back<br/><em>in time.</em></h2>
-      <p className="time-intro-copy">From what I’m building today<br/>to where it all began.</p>
-      <div className="time-year" aria-hidden="true"><AnimatePresence mode="wait" initial={false}><motion.span key={chapters[active].year} initial={reduced?false:{opacity:0,y:22}} animate={{opacity:1,y:0}} exit={reduced?undefined:{opacity:0,y:-22}} transition={{duration:.25}}>{chapters[active].year}</motion.span></AnimatePresence><span className="time-year-caption">{String(active+1).padStart(2,'0')} / {String(chapters.length).padStart(2,'0')} · SCROLL BACK IN TIME ↓</span></div>
-      <nav className="time-chapters-nav" aria-label="Journey chapters">{chapters.map((chapter,index)=><a key={chapter.id} href={`#journey-${chapter.id}`} aria-current={active===index?'step':undefined}><span aria-hidden="true">{String(index+1).padStart(2,'0')}</span>{chapter.label}</a>)}</nav>
+      <p className="eyebrow">{t('A LITTLE OF MY JOURNEY','MEIN WEG')}</p>
+      <h2 id="journey-title">{t('Let’s go back','Eine Reise')}<br/><em>{t('in time.','durch die Zeit.')}</em></h2>
+      <p className="time-intro-copy">{t('From what I’m building today','Von meiner heutigen Arbeit')}<br/>{t('to where it all began.','bis dorthin, wo alles begann.')}</p>
+      <div className="time-year" aria-hidden="true"><AnimatePresence mode="wait" initial={false}><motion.span key={chapters[active].year} initial={reduced?false:{opacity:0,y:22}} animate={{opacity:1,y:0}} exit={reduced?undefined:{opacity:0,y:-22}} transition={{duration:.25}}>{chapters[active].year}</motion.span></AnimatePresence><span className="time-year-caption">{String(active+1).padStart(2,'0')} / {String(chapters.length).padStart(2,'0')} · {t('SCROLL BACK IN TIME','DURCH DIE ZEIT SCROLLEN')} ↓</span></div>
+      <nav className="time-chapters-nav" aria-label={t('Journey chapters','Stationen meines Werdegangs')}>{chapters.map((chapter,index)=><a key={chapter.id} href={`#journey-${chapter.id}`} aria-current={active===index?'step':undefined}><span aria-hidden="true">{String(index+1).padStart(2,'0')}</span>{chapter.label}</a>)}</nav>
     </div>
     <div className="time-track">
       <div className="time-track-line" aria-hidden="true"><motion.div className="time-track-progress" style={ready&&!reduced?{scaleY:scrollYProgress}:undefined}/></div>
