@@ -447,3 +447,43 @@ html{scroll-behavior:smooth}
  .footer{justify-content:center;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){.menu-icon i{transition:none}}
+
+/* Mobile: a clear reading order for projects, contact, and the journey. */
+@media(max-width:700px){
+ .project-open,.project-demo-link>span[aria-hidden],.contact-email-arrow,.contact-social>span[aria-hidden],.section-chapter b,.about-chapter b,.timeline-arrow,.case-links a>span[aria-hidden],.next-project>span:last-child>span[aria-hidden]{display:none}
+ .work-card.compact-project,.personal-grid .work-card.learning-project{text-align:left;align-items:stretch}
+ .work-card.compact-project{gap:16px;padding:18px}
+ .compact-project h3 a{justify-content:flex-start}
+ .work-card.compact-project h3{margin-bottom:9px}
+ .project-kind{margin-bottom:6px}
+ .project-excerpt{line-height:1.65}
+ .project-thumbnail img{height:auto;aspect-ratio:16/10;object-fit:cover}
+ .project-technologies,.learning-project .project-technologies{justify-content:flex-start;gap:12px}
+ .project-technologies .stack{justify-content:flex-start;gap:7px}
+ .project-technologies .logo-stack.stack.compact li{width:38px;height:38px;padding:7px}
+ .personal-grid .work-card.learning-project{gap:14px;padding:24px 0}
+ .learning-project .learning-number{align-self:flex-start}
+ .learning-project .project-thumbnail img{height:auto;aspect-ratio:16/10}
+ .contact-content{padding:32px 18px}
+ .contact h2{font-size:clamp(33px,9vw,48px);line-height:1.14}
+ .contact p:not(.eyebrow){line-height:1.65}
+ .contact .desktop-break{display:none}
+ .contact-email-button{display:flex;justify-content:center;align-items:center;min-height:60px;padding:16px 12px}
+ .contact-email-address{font-size:clamp(15px,4.4vw,20px);overflow-wrap:anywhere}
+ .contact-socials{gap:10px}
+ .contact-social{justify-content:center;min-width:130px;min-height:48px;gap:10px;padding:10px 14px}
+ .time-intro{text-align:left}
+ .time-year{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:0;margin:25px 0 18px;padding:16px 18px;border:1px solid #b997e333;border-radius:14px;background:#b997e30c}
+ .time-year>span:first-child{min-width:0;font-size:clamp(56px,17vw,68px)}
+ .time-year-caption{max-width:11rem;margin:0;text-align:right;font-size:11px;line-height:1.55}
+ .time-chapters-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .time-chapters-nav a{min-width:0;min-height:44px;padding:9px 10px;gap:8px;border:1px solid #b997e32b;border-radius:9px;background:#b997e30a;font-size:12px;line-height:1.35;text-align:left;white-space:normal}
+ .time-chapters-nav a[aria-current=step]{border-color:#c4a0fb99;background:#b997e320}
+ .time-chapters-nav a>span{flex:none;font-size:11px}
+ .time-experience{gap:28px}
+ .time-track{padding-left:25px}
+ .time-chapter{min-height:0;padding-bottom:38px}
+ .chapter-node{left:-24px}
+ .chapter-topline{margin-bottom:20px}
+ .chapter-result{margin-top:18px}
+}
